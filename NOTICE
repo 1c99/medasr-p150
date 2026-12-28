@@ -1,0 +1,80 @@
+medasr-p150
+Copyright 2026 1c99
+
+The port code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is unofficial and is not affiliated with or endorsed by Tenstorrent, Google or Babylon Health.
+
+Research use only. Not a medical device. Not for clinical use: every transcript needs a person to check it.
+
+Model weights (not included in this repository, not re-hosted)
+  MedASR, https://huggingface.co/google/medasr, revision ae1e4845b4b07479735d93e1e591e566435b7104 (a gated
+  repository), governed by the Health AI Developer Foundations terms of use
+  (https://developers.google.com/health-ai-developer-foundations/terms), including their use restrictions.
+  dev/fetch_weights.sh downloads the release files from that repository, with the user's own Hugging Face account
+  after the user has accepted those terms, and checks them against upstream.lock.json. The KenLM language models
+  (lm_6.*) are neither fetched nor used.
+
+Evaluation data (no file of it is included in this repository)
+  PriMock57: A. Papadopoulos Korfiatis, F. Moramarco, R. Sarac, A. Savkov, "PriMock57: A Dataset Of Primary Care
+  Mock Consultations", Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (2022),
+  https://arxiv.org/abs/2204.00333; data https://github.com/babylonhealth/primock57 at commit
+  cd2ac707ad03cb4d2531f4ec6b90c659bf4357c5, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),
+  provided without warranties.
+  Our changes: for evaluation only, this port cuts 171 segments of at most 20 s from the 114 channel recordings (two
+  per doctor channel, one per patient channel; docs/GATES_RS.md section 1), transcribes them with the model on the CPU
+  and on the p150a, and scores the transcripts against the corpus's transcripts after its own clean-up. This
+  repository holds file and segment hashes, sample ranges, word counts and figures computed from the data (distances
+  from fp32, word error rates, error counts); it holds no PriMock57 audio, reference text or model transcript of it.
+
+  The first, synthetic gate (docs/GATES.md) used macOS system voices reading texts written for this port, generated
+  locally; that audio is not included.
+
+  The only model transcripts shipped here are those of this port's own synthetic gate and development recordings,
+  whose text is our own, written for this port (in m1_extract.json and the three m3_score records); no PriMock57
+  transcript and no transcript of Google's test audio is shipped.
+
+Third-party code followed or re-implemented
+  Hugging Face transformers 5.12.1, https://github.com/huggingface/transformers, Apache-2.0.
+  code/tt_medasr/reference.py, features.py and chunking.py are modified re-implementations of its
+  models/lasr/modeling_lasr.py, feature_extraction_lasr.py and tokenization_lasr.py ("Copyright 2025 The
+  HuggingFace Inc. team and Google LLC") and pipelines/automatic_speech_recognition.py ("Copyright 2021 The
+  HuggingFace Team"), and are tested against them. The transformers 5.12.1 wheel ships its licence and no NOTICE file.
+  Google-Health/medasr, https://github.com/Google-Health/medasr, commit ad843cb81b3e610e1868ed38f7230a70b66ed7e8,
+  Apache-2.0, "Copyright 2025 Google LLC": code/tt_medasr/text.py re-implements the word error normalisation of its
+  quick-start notebook. That repository has no NOTICE file at that commit.
+  tt-metal models/experimental/parakeet (Apache-2.0): read as a reference for Conformer ops; no code copied.
+
+  tt-metal / TTNN v0.81.0-rc1 (18b718f8cc9c9f15ecec754e28489d1dc915dd81), Tenstorrent, Apache-2.0, unmodified.
+  tt-med-common 0.5.0 (code/tt_medasr/_vendor/tt_med_common), the shared code of the tt-med ports, same author,
+  Apache-2.0.
+
+Paper
+  Wu et al., "MedASR: An Open-Source Model for High-Accuracy Medical Dictation", arXiv 2605.16555 (CC BY 4.0): cited.
+
+Adapted code and upstream NOTICE files (Apache-2.0 section 4(d))
+
+Files here that are adapted from another project, each with the original's own copyright line:
+
+  code/tt_medasr/_vendor/tt_med_common/vit.py (vendored; this port does not use it): from tt-metal
+  models/experimental/depth_anything_v2/tt/model_def.py: "SPDX-FileCopyrightText: © 2025 Tenstorrent AI ULC",
+  "SPDX-License-Identifier: Apache-2.0"
+
+----- begin tt-metal NOTICE (18b718f8) -----
+tt-metal
+Copyright 2026 Tenstorrent USA, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+----- end tt-metal NOTICE -----
+
+The rest of tt-metal's NOTICE covers LLVM-derived files and third-party build dependencies that this repository does
+not include.

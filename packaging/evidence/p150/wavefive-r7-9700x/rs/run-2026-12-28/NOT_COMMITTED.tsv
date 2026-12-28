@@ -1,0 +1,16 @@
+path	bytes	sha256	reason
+./data/device/attempt-1/host.log	918	d806075b28f3a5b313f3c4c449db5e908182fe71d555d28689b4385f862ea367	holds a home path or the host name; kept on the test PC
+./data/device/attempt-1/time.txt	1044	3f2a4f71046ae86bd7e4c87e941daffb255749175e34f4ea68eb6d4bbb4724c0	holds a home path or the host name; kept on the test PC
+./data/refs/attempt-1/host.log	920	3130ef43534e5bac38f1fb7e367b66f0c66311214e9a1450b2fb3e919ee5f7fb	holds a home path or the host name; kept on the test PC
+./data/refs/attempt-1/run.log	6094	0de3b8f67df842f86c1792b2a074ae191acf336159a1ce1f2f49ddb03337a9c6	holds a home path or the host name; kept on the test PC
+./data/refs/attempt-1/time.txt	1047	ff87ee1e617f674bcd34e8ae4b4da0869ed5fa6bb5bfd95ce34bb188a81762e8	holds a home path or the host name; kept on the test PC
+./data/score/device-1/attempt-1/time.txt	1091	a2e9ceb3c6ec28fe53787abfcfeb8e19e26f463d8d26f263cf51176287075ccf	holds a home path or the host name; kept on the test PC
+./data/select/attempt-1/time.txt	859	81ce77af096eb6c92fc8b8dd1230bcad862c3d2b5f5868247111f41d6ff99cd5	holds a home path or the host name; kept on the test PC
+./data/speed/attempt-1/host.log	959	202ac4993f1e07942b855aacbe9f0b57638e33da5d74e148a60115baf27ae864	holds a home path or the host name; kept on the test PC
+./data/speed/attempt-1/time.txt	1081	9b5912613de3711d9fba085cabe41b2754f4ed6c9f327263558c18bc1176d779	holds a home path or the host name; kept on the test PC
+./data/wer/device-1/attempt-1/time.txt	1077	01d29a8c00109d852326969a9be3f7b403b40f6d18f58e066a4038dcddd5266b	holds a home path or the host name; kept on the test PC
+./run/device.out	78	bdccc4a0ec9573c446b874984e2fe77b85c92f27d940dff07d71670df816cd99	holds a home path or the host name; kept on the test PC
+./run/score.out	1739	009db64a46f040d6e6720c952353ed92bc52519d15c3e679ef1efa04dda78d8e	holds a home path or the host name; kept on the test PC
+./run/speed.out	519	cd542ccb060907b156327687ebbe477cb06b8e95eee451940e4a4337129eb0a9	holds a home path or the host name; kept on the test PC
+./run/wer.out	997	5cb583db03e011ac00d032208054c349935b34ae72b9e360d5f70e7f04b9b59a	holds a home path or the host name; kept on the test PC
+./data/refs/attempt-1/reference_manifest.v2.json	632826	3edb4520525dd8ea8d59d985f49769d504b9fb465e5a5386a7694004b6d5ad13	same file as the manifest committed at R

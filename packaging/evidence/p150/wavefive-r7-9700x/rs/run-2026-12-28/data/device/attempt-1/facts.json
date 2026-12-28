@@ -1,0 +1,17 @@
+{
+ "kind": "registered",
+ "commit": "c0297da3651c7cbca092b5e0430c20c98c290b26",
+ "freeze": "5a1113b3f0500b892e60474849b443aee41dafea",
+ "release_revision": "ae1e4845b4b07479735d93e1e591e566435b7104",
+ "profile_name": "accurate",
+ "profile": {
+  "weights": "bfloat16",
+  "act": "bfloat16",
+  "fidelity": "HiFi4",
+  "attention": "sdpa",
+  "depthwise": "conv1d"
+ },
+ "traced": true,
+ "transformers": "5.12.1",
+ "host_steps": "log-mel features, padding, masks; argmax, chunk join, CTC decode"
+}

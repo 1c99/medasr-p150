@@ -1,0 +1,32 @@
+{
+ "source": "facts.json of the upstream-pipeline run of 2026-12-29, with its host field left out",
+ "commit": "a1197455c2420cd8a6dd70b8080b5df418d5d8c5",
+ "release_revision": "ae1e4845b4b07479735d93e1e591e566435b7104",
+ "hyp_sha256": {
+  "items": "eb40452095b2bd06105738b3c7a175f67c1365198a34dc5baa3a16c98218a0e9",
+  "recordings": "e3b83c4f5626b3a231d80282a31731b02ca51e463ea4d49857fbec4cf968cf49"
+ },
+ "audio_seconds": {
+  "items": 2332.8920625,
+  "recordings": 62171.46
+ },
+ "pipeline": {
+  "type": "ctc",
+  "model": "LasrForCTC",
+  "dtype": "torch.float32",
+  "tokenizer": "LasrTokenizer",
+  "device": "cpu",
+  "chunk_length_s": 20.0,
+  "stride_length_s": 2.0
+ },
+ "audio": "float32 = int16/32768 from the checked WAV, passed as an array (no ffmpeg)",
+ "language_model": {
+  "used": false,
+  "lm_6.kenlm_in_release_folder": false,
+  "pyctcdecode": false,
+  "kenlm": false
+ },
+ "torch_threads": 4,
+ "transformers": "5.12.1",
+ "numpy": "1.26.4"
+}

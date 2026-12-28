@@ -1,0 +1,767 @@
+{
+ "verdict": "PASS",
+ "device_run": {
+  "port_commit": "7f6c00d09cff9b6a929f53a03d0255dd500ba35f",
+  "started": "2026-12-26 02:00:27 +0900",
+  "profile_name": "accurate",
+  "profile": {
+   "weights": "bfloat16",
+   "act": "bfloat16",
+   "fidelity": "HiFi4",
+   "attention": "sdpa",
+   "depthwise": "conv1d"
+  },
+  "chunks": 24,
+  "traced": true,
+  "host_steps": "log-mel features, padding, masks; argmax, chunk join, CTC decode"
+ },
+ "reference_host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX2",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "ONEDNN_MAX_CPU_ISA": "AVX2",
+   "OMP_NUM_THREADS": "8",
+   "MKL_NUM_THREADS": "8"
+  },
+  "deviations": []
+ },
+ "reference_commit": "7f6c00d09cff9b6a929f53a03d0255dd500ba35f",
+ "device_file_sha256": "e6aeb57516ff0cbdf58aa72691296356dd1795c6c4661d5545469c541dfaa99e",
+ "binding": {
+  "manifest_sha256": "b1f51ce7b4424983391135a38e2db441d95504535cdcfbd9ee057ce0bdc5620a",
+  "reference_files_sha256": {
+   "ref_fp32_sub.pt": "7cce766ccd7174824fb18ecf66a2211106dd9d4e4a17a192b6eb078531489dcc",
+   "ref_fp32_h4.pt": "f7998b741594e1e0799851e46e049f7f8f69a89a53c8bd077799590755a5dd0b",
+   "ref_fp32_h8.pt": "57570c86f0a88db46df66458b3878156c9c1e43415af7d84e756dc9862b45414",
+   "ref_fp32_h12.pt": "258bbd0af51729b7f9ff493b942bb6e306e71598de61663dd9446df9508e4082",
+   "ref_fp32_enc.pt": "ae4cc911a4dffc1e1a8843db58d66acef58bd7763a78f380df82f3861818ac1e",
+   "ref_fp32_logits.pt": "2770126303f09c4eef314c8244a848be7ef2e489b8e6e8f1b2ec9ce10d89ea53",
+   "ref_bf16_sub.pt": "9a9e62f174ae151bb76d7c3a7b6efffb4499aad3d5170ef5a685215afce3696e",
+   "ref_bf16_h4.pt": "603164e5852e475570b23fb82ace688cc10463a1aa98faf24925a3b54430b279",
+   "ref_bf16_h8.pt": "2db960bcf4fd052aadf85bb630c03d0f2411f31427325138d78902ad5bbced07",
+   "ref_bf16_h12.pt": "eb6235a9f67af540eac65c81c652f33d9d0894ba3418b323d2a4783e79eb5928",
+   "ref_bf16_enc.pt": "0e85f9364234c040477f1ff56bfe9df8779b295b3804f3a4bc0c60498bbcf5ce",
+   "ref_bf16_logits.pt": "9072134f28301ddfbb7289c03af86039aad31511d894ff8865a23bf3edb8978b"
+  }
+ },
+ "rows": [
+  {
+   "key": "sub_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 9.771997620644512e-06,
+   "e_ref": 1.0980241178404349e-05,
+   "bound": 2.6470361767606522e-05,
+   "reason": "d_device 9.772e-06 <= 1.5 * 1.09802e-05 + 1e-05"
+  },
+  {
+   "key": "sub_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.004471003191393142,
+   "e_ref": 0.004698026476504589,
+   "bound": 0.009047039714756884,
+   "reason": "d_device 0.004471 <= 1.5 * 0.00469803 + 0.002"
+  },
+  {
+   "key": "h4_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 1.6250537299145051e-06,
+   "e_ref": 1.929097834463267e-05,
+   "bound": 3.8936467516949004e-05,
+   "reason": "d_device 1.62505e-06 <= 1.5 * 1.9291e-05 + 1e-05"
+  },
+  {
+   "key": "h4_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.002056796161438866,
+   "e_ref": 0.006288594743776969,
+   "bound": 0.011432892115665453,
+   "reason": "d_device 0.0020568 <= 1.5 * 0.00628859 + 0.002"
+  },
+  {
+   "key": "h8_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 2.0108496870951953e-06,
+   "e_ref": 1.5341972449567365e-05,
+   "bound": 3.3012958674351046e-05,
+   "reason": "d_device 2.01085e-06 <= 1.5 * 1.5342e-05 + 1e-05"
+  },
+  {
+   "key": "h8_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.002278627629785489,
+   "e_ref": 0.005713678578752389,
+   "bound": 0.010570517868128583,
+   "reason": "d_device 0.00227863 <= 1.5 * 0.00571368 + 0.002"
+  },
+  {
+   "key": "h12_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 2.0399879036014923e-06,
+   "e_ref": 1.6230898860492005e-05,
+   "bound": 3.4346348290738006e-05,
+   "reason": "d_device 2.03999e-06 <= 1.5 * 1.62309e-05 + 1e-05"
+  },
+  {
+   "key": "h12_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.0023649011665506435,
+   "e_ref": 0.005704367589908415,
+   "bound": 0.010556551384862622,
+   "reason": "d_device 0.0023649 <= 1.5 * 0.00570437 + 0.002"
+  },
+  {
+   "key": "enc_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 9.063693216515567e-06,
+   "e_ref": 4.474119482744676e-05,
+   "bound": 7.711179224117014e-05,
+   "reason": "d_device 9.06369e-06 <= 1.5 * 4.47412e-05 + 1e-05"
+  },
+  {
+   "key": "enc_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.0042722678477558965,
+   "e_ref": 0.009885296129436104,
+   "bound": 0.016827944194154155,
+   "reason": "d_device 0.00427227 <= 1.5 * 0.0098853 + 0.002"
+  },
+  {
+   "key": "logits_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 9.741966316867412e-06,
+   "e_ref": 2.8456693225598073e-05,
+   "bound": 5.268503983839711e-05,
+   "reason": "d_device 9.74197e-06 <= 1.5 * 2.84567e-05 + 1e-05"
+  },
+  {
+   "key": "logits_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.004533549251818909,
+   "e_ref": 0.007930842425223952,
+   "bound": 0.013896263637835927,
+   "reason": "d_device 0.00453355 <= 1.5 * 0.00793084 + 0.002"
+  },
+  {
+   "key": "frames_agreement",
+   "verdict": "PASS",
+   "type": "agreement",
+   "d_device": 0.0019651191353475816,
+   "e_ref": 0.003561778432817464,
+   "bound": 0.006342667649226196,
+   "reason": "d_device 0.00196512 <= 1.5 * 0.00356178 + 0.001"
+  },
+  {
+   "key": "words_agreement",
+   "verdict": "PASS",
+   "type": "agreement",
+   "d_device": 0.0,
+   "e_ref": 0.001388888888888884,
+   "bound": 0.003083333333333326,
+   "reason": "d_device 0 <= 1.5 * 0.00138889 + 0.001"
+  }
+ ],
+ "per_item": {
+  "g01": {
+   "device": {
+    "sub_pcc": 0.9999902515379306,
+    "sub_nrmse": 0.00445693578141864,
+    "h4_pcc": 0.9999985710182986,
+    "h4_nrmse": 0.0019359442642603063,
+    "h8_pcc": 0.9999982759388732,
+    "h8_nrmse": 0.002123826196675463,
+    "h12_pcc": 0.9999981714402253,
+    "h12_nrmse": 0.0022389615201186784,
+    "enc_pcc": 0.999990837486399,
+    "enc_nrmse": 0.004292109617476909,
+    "logits_pcc": 0.9999901958475853,
+    "logits_nrmse": 0.00455981482114827,
+    "frames_agreement": 0.9964285714285714
+   },
+   "bf16": {
+    "sub_pcc": 0.9999890118585839,
+    "sub_nrmse": 0.004695087682012578,
+    "h4_pcc": 0.9999821826058388,
+    "h4_nrmse": 0.006045813870114188,
+    "h8_pcc": 0.9999860756863637,
+    "h8_nrmse": 0.005447169019463415,
+    "h12_pcc": 0.9999853377777084,
+    "h12_nrmse": 0.005428348626968537,
+    "enc_pcc": 0.9999647954012482,
+    "enc_nrmse": 0.008913357918948433,
+    "logits_pcc": 0.9999796280859434,
+    "logits_nrmse": 0.0069653484859601425,
+    "frames_agreement": 0.9892857142857143
+   }
+  },
+  "g02": {
+   "device": {
+    "sub_pcc": 0.9999905793127584,
+    "sub_nrmse": 0.004394396819190208,
+    "h4_pcc": 0.9999985169407231,
+    "h4_nrmse": 0.002001691368161125,
+    "h8_pcc": 0.9999981770109513,
+    "h8_nrmse": 0.0021760563958475067,
+    "h12_pcc": 0.9999981952299932,
+    "h12_nrmse": 0.002316029266911699,
+    "enc_pcc": 0.9999895008204078,
+    "enc_nrmse": 0.004582835345908856,
+    "logits_pcc": 0.9999901942221454,
+    "logits_nrmse": 0.004498181065801283,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999894731787021,
+    "sub_nrmse": 0.0045964433734866006,
+    "h4_pcc": 0.9999808969175183,
+    "h4_nrmse": 0.006292984197480749,
+    "h8_pcc": 0.9999853687151826,
+    "h8_nrmse": 0.005613428345003438,
+    "h12_pcc": 0.9999840937086811,
+    "h12_nrmse": 0.005641191380508233,
+    "enc_pcc": 0.9999588326466909,
+    "enc_nrmse": 0.00945879351918601,
+    "logits_pcc": 0.9999762635152388,
+    "logits_nrmse": 0.00720282294130238,
+    "frames_agreement": 0.9955156950672646
+   }
+  },
+  "g03": {
+   "device": {
+    "sub_pcc": 0.9999890188002978,
+    "sub_nrmse": 0.004718310182036668,
+    "h4_pcc": 0.999998049118047,
+    "h4_nrmse": 0.002194804785437436,
+    "h8_pcc": 0.9999976899243379,
+    "h8_nrmse": 0.002401033777727042,
+    "h12_pcc": 0.9999980180133127,
+    "h12_nrmse": 0.002342655182981792,
+    "enc_pcc": 0.9999913371893804,
+    "enc_nrmse": 0.00418415218099583,
+    "logits_pcc": 0.9999897536852149,
+    "logits_nrmse": 0.004567401188785975,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999877834971866,
+    "sub_nrmse": 0.004952859789850065,
+    "h4_pcc": 0.999979292387259,
+    "h4_nrmse": 0.006497792744974231,
+    "h8_pcc": 0.9999833505238539,
+    "h8_nrmse": 0.0059844474316984135,
+    "h12_pcc": 0.9999836501642086,
+    "h12_nrmse": 0.005733726363095262,
+    "enc_pcc": 0.9999641520560306,
+    "enc_nrmse": 0.009024292473695735,
+    "logits_pcc": 0.9999768895144713,
+    "logits_nrmse": 0.007272461722848226,
+    "frames_agreement": 0.9927007299270073
+   }
+  },
+  "g04": {
+   "device": {
+    "sub_pcc": 0.9999903929210192,
+    "sub_nrmse": 0.004423830605712715,
+    "h4_pcc": 0.9999985436745262,
+    "h4_nrmse": 0.0020026722183220922,
+    "h8_pcc": 0.9999982131136673,
+    "h8_nrmse": 0.002152762734693431,
+    "h12_pcc": 0.9999983716660908,
+    "h12_nrmse": 0.002164494748822162,
+    "enc_pcc": 0.999991891208608,
+    "enc_nrmse": 0.004053263988132212,
+    "logits_pcc": 0.9999907243535197,
+    "logits_nrmse": 0.004472287189303207,
+    "frames_agreement": 0.9963636363636363
+   },
+   "bf16": {
+    "sub_pcc": 0.9999892703967381,
+    "sub_nrmse": 0.004639610289280277,
+    "h4_pcc": 0.999983277296515,
+    "h4_nrmse": 0.005850573301063841,
+    "h8_pcc": 0.9999872443136724,
+    "h8_nrmse": 0.005169205169075795,
+    "h12_pcc": 0.9999864258473126,
+    "h12_nrmse": 0.005212658034619871,
+    "enc_pcc": 0.9999665122208745,
+    "enc_nrmse": 0.008594510553111293,
+    "logits_pcc": 0.999980469971724,
+    "logits_nrmse": 0.006751265436050436,
+    "frames_agreement": 0.9963636363636363
+   }
+  },
+  "g05": {
+   "device": {
+    "sub_pcc": 0.9999908893345739,
+    "sub_nrmse": 0.004354323477329601,
+    "h4_pcc": 0.9999985467461054,
+    "h4_nrmse": 0.0019851246767256447,
+    "h8_pcc": 0.9999981747965196,
+    "h8_nrmse": 0.0021736134104861056,
+    "h12_pcc": 0.9999981571676849,
+    "h12_nrmse": 0.002341118205074611,
+    "enc_pcc": 0.9999907456565827,
+    "enc_nrmse": 0.004343168313062721,
+    "logits_pcc": 0.9999906298104454,
+    "logits_nrmse": 0.004434288383500115,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999895021531782,
+    "sub_nrmse": 0.004612479758513573,
+    "h4_pcc": 0.9999801537319359,
+    "h4_nrmse": 0.0063822786198987815,
+    "h8_pcc": 0.9999844413474073,
+    "h8_nrmse": 0.005755615869337986,
+    "h12_pcc": 0.9999845317140117,
+    "h12_nrmse": 0.0055693678995024695,
+    "enc_pcc": 0.9999631183567101,
+    "enc_nrmse": 0.008916392949764833,
+    "logits_pcc": 0.9999786708339702,
+    "logits_nrmse": 0.006946298372579391,
+    "frames_agreement": 0.996309963099631
+   }
+  },
+  "g06": {
+   "device": {
+    "sub_pcc": 0.99998968023994,
+    "sub_nrmse": 0.00458200918554427,
+    "h4_pcc": 0.9999981414427727,
+    "h4_nrmse": 0.0021613006829377195,
+    "h8_pcc": 0.9999977191267175,
+    "h8_nrmse": 0.002389401556438894,
+    "h12_pcc": 0.9999980264859677,
+    "h12_nrmse": 0.002352566438861185,
+    "enc_pcc": 0.9999892449605646,
+    "enc_nrmse": 0.004639252606347104,
+    "logits_pcc": 0.9999886217497426,
+    "logits_nrmse": 0.004807067500181359,
+    "frames_agreement": 0.9955156950672646
+   },
+   "bf16": {
+    "sub_pcc": 0.9999883000356616,
+    "sub_nrmse": 0.004845979603102022,
+    "h4_pcc": 0.999980441801359,
+    "h4_nrmse": 0.006310572919692989,
+    "h8_pcc": 0.999984297541295,
+    "h8_nrmse": 0.005841747038817442,
+    "h12_pcc": 0.999985847404294,
+    "h12_nrmse": 0.005331172517060995,
+    "enc_pcc": 0.9999542247737486,
+    "enc_nrmse": 0.0100418082292748,
+    "logits_pcc": 0.9999683299715317,
+    "logits_nrmse": 0.00832015460005481,
+    "frames_agreement": 1.0
+   }
+  },
+  "g07": {
+   "device": {
+    "sub_pcc": 0.9999908027028648,
+    "sub_nrmse": 0.004349893963245314,
+    "h4_pcc": 0.999998588246691,
+    "h4_nrmse": 0.0019902062479927665,
+    "h8_pcc": 0.999998333345318,
+    "h8_nrmse": 0.002117263131399044,
+    "h12_pcc": 0.9999982526601796,
+    "h12_nrmse": 0.0022331644508774002,
+    "enc_pcc": 0.9999917126216401,
+    "enc_nrmse": 0.004091647502349497,
+    "logits_pcc": 0.9999915418758091,
+    "logits_nrmse": 0.004257702869215355,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999894917007929,
+    "sub_nrmse": 0.004597814504707436,
+    "h4_pcc": 0.9999801005750987,
+    "h4_nrmse": 0.006384647473889572,
+    "h8_pcc": 0.9999864156014484,
+    "h8_nrmse": 0.005396298129782362,
+    "h12_pcc": 0.9999854528587921,
+    "h12_nrmse": 0.0054007682291795575,
+    "enc_pcc": 0.9999677768305761,
+    "enc_nrmse": 0.008373903879764957,
+    "logits_pcc": 0.9999811819026065,
+    "logits_nrmse": 0.006555618228189054,
+    "frames_agreement": 0.9960474308300395
+   }
+  },
+  "g08": {
+   "device": {
+    "sub_pcc": 0.9999894316396674,
+    "sub_nrmse": 0.004631120356099582,
+    "h4_pcc": 0.999998563936031,
+    "h4_nrmse": 0.0020019481193904345,
+    "h8_pcc": 0.9999980975149506,
+    "h8_nrmse": 0.002225450243550843,
+    "h12_pcc": 0.9999978845360852,
+    "h12_nrmse": 0.002420950858064438,
+    "enc_pcc": 0.9999917868713413,
+    "enc_nrmse": 0.0040618473454561,
+    "logits_pcc": 0.9999909074351544,
+    "logits_nrmse": 0.004384484624801959,
+    "frames_agreement": 0.9945652173913043
+   },
+   "bf16": {
+    "sub_pcc": 0.9999881110580043,
+    "sub_nrmse": 0.0048830427883888965,
+    "h4_pcc": 0.9999820212142347,
+    "h4_nrmse": 0.006105654964358691,
+    "h8_pcc": 0.9999853671629156,
+    "h8_nrmse": 0.00562129714949754,
+    "h12_pcc": 0.9999835848760797,
+    "h12_nrmse": 0.005739725926026147,
+    "enc_pcc": 0.9999644088238938,
+    "enc_nrmse": 0.009003928983685195,
+    "logits_pcc": 0.9999789990787452,
+    "logits_nrmse": 0.00698746056410699,
+    "frames_agreement": 1.0
+   }
+  },
+  "g09": {
+   "device": {
+    "sub_pcc": 0.9999905377716776,
+    "sub_nrmse": 0.004388149340561968,
+    "h4_pcc": 0.9999982733562615,
+    "h4_nrmse": 0.002114358784616424,
+    "h8_pcc": 0.999997670522586,
+    "h8_nrmse": 0.002417802741443127,
+    "h12_pcc": 0.9999975077666414,
+    "h12_nrmse": 0.002547921876904344,
+    "enc_pcc": 0.9999894040983529,
+    "enc_nrmse": 0.004653837438528027,
+    "logits_pcc": 0.9999897147054373,
+    "logits_nrmse": 0.004703444851357626,
+    "frames_agreement": 0.9966887417218543
+   },
+   "bf16": {
+    "sub_pcc": 0.9999891316300257,
+    "sub_nrmse": 0.00467188330932031,
+    "h4_pcc": 0.9999797555899164,
+    "h4_nrmse": 0.006444120855424199,
+    "h8_pcc": 0.999984057180982,
+    "h8_nrmse": 0.0058535000799712945,
+    "h12_pcc": 0.9999831200992361,
+    "h12_nrmse": 0.005813541660697615,
+    "enc_pcc": 0.9999628773122461,
+    "enc_nrmse": 0.008992802099210264,
+    "logits_pcc": 0.9999791570320736,
+    "logits_nrmse": 0.006828498814008172,
+    "frames_agreement": 1.0
+   }
+  },
+  "g10": {
+   "device": {
+    "sub_pcc": 0.9999911323223789,
+    "sub_nrmse": 0.004307667244540633,
+    "h4_pcc": 0.9999985004459694,
+    "h4_nrmse": 0.00200156550574652,
+    "h8_pcc": 0.9999980603976883,
+    "h8_nrmse": 0.0022425728508831295,
+    "h12_pcc": 0.9999981694215611,
+    "h12_nrmse": 0.0022356140726738495,
+    "enc_pcc": 0.9999920675334454,
+    "enc_nrmse": 0.004008641118648708,
+    "logits_pcc": 0.9999910178693355,
+    "logits_nrmse": 0.004324079631335154,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.999989779447314,
+    "sub_nrmse": 0.004551691777110598,
+    "h4_pcc": 0.9999809908054922,
+    "h4_nrmse": 0.006234874138411445,
+    "h8_pcc": 0.9999853421866332,
+    "h8_nrmse": 0.005605618094526891,
+    "h12_pcc": 0.9999836604592985,
+    "h12_nrmse": 0.0057246617594338125,
+    "enc_pcc": 0.9999677605408155,
+    "enc_nrmse": 0.008526813298417585,
+    "logits_pcc": 0.9999805607740211,
+    "logits_nrmse": 0.006590132566814884,
+    "frames_agreement": 0.9956709956709957
+   }
+  },
+  "g11": {
+   "device": {
+    "sub_pcc": 0.9999901198230294,
+    "sub_nrmse": 0.0044775835493473535,
+    "h4_pcc": 0.9999985005812341,
+    "h4_nrmse": 0.0020338529138570908,
+    "h8_pcc": 0.9999981801238325,
+    "h8_nrmse": 0.002198100426896333,
+    "h12_pcc": 0.9999980242457089,
+    "h12_nrmse": 0.002293608886871862,
+    "enc_pcc": 0.9999912407384041,
+    "enc_nrmse": 0.004226313448273558,
+    "logits_pcc": 0.9999903862755165,
+    "logits_nrmse": 0.004517234568240087,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999891231180387,
+    "sub_nrmse": 0.004667930413125579,
+    "h4_pcc": 0.9999824078971129,
+    "h4_nrmse": 0.0060220985642516385,
+    "h8_pcc": 0.999985626365377,
+    "h8_nrmse": 0.005567412949227553,
+    "h12_pcc": 0.9999857019365155,
+    "h12_nrmse": 0.0053523006558654435,
+    "enc_pcc": 0.9999639697719214,
+    "enc_nrmse": 0.008806470045995786,
+    "logits_pcc": 0.9999797116379153,
+    "logits_nrmse": 0.0066671895893445875,
+    "frames_agreement": 0.9959016393442623
+   }
+  },
+  "g12": {
+   "device": {
+    "sub_pcc": 0.9999910196080555,
+    "sub_nrmse": 0.004315512978970477,
+    "h4_pcc": 0.9999981291871934,
+    "h4_nrmse": 0.002156992315091083,
+    "h8_pcc": 0.999997716344539,
+    "h8_nrmse": 0.0023927381499750837,
+    "h12_pcc": 0.9999975230641148,
+    "h12_nrmse": 0.0025909667590709316,
+    "enc_pcc": 0.9999876071566705,
+    "enc_nrmse": 0.005004115648626072,
+    "logits_pcc": 0.9999880055674824,
+    "logits_nrmse": 0.005059903020819934,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999897541404645,
+    "sub_nrmse": 0.004558120935131816,
+    "h4_pcc": 0.9999777980655945,
+    "h4_nrmse": 0.00672545413294219,
+    "h8_pcc": 0.9999814270394358,
+    "h8_nrmse": 0.006269702210026467,
+    "h12_pcc": 0.9999853352001037,
+    "h12_nrmse": 0.005450810124441537,
+    "enc_pcc": 0.9999561872477118,
+    "enc_nrmse": 0.009750483828824309,
+    "logits_pcc": 0.9999721107332883,
+    "logits_nrmse": 0.00792701824703527,
+    "frames_agreement": 1.0
+   }
+  },
+  "g13": {
+   "device": {
+    "sub_pcc": 0.9999899013444157,
+    "sub_nrmse": 0.004529527528036964,
+    "h4_pcc": 0.9999984845466481,
+    "h4_nrmse": 0.0020072963474883094,
+    "h8_pcc": 0.9999982135686251,
+    "h8_nrmse": 0.002195016786435019,
+    "h12_pcc": 0.9999980476153794,
+    "h12_nrmse": 0.002325170069647101,
+    "enc_pcc": 0.9999913782726096,
+    "enc_nrmse": 0.004169112698121711,
+    "logits_pcc": 0.9999910012526254,
+    "logits_nrmse": 0.00435720252919063,
+    "frames_agreement": 0.9971077368040492
+   },
+   "bf16": {
+    "sub_pcc": 0.9999888058407668,
+    "sub_nrmse": 0.004737605194119007,
+    "h4_pcc": 0.9999815244714017,
+    "h4_nrmse": 0.0061637352070036296,
+    "h8_pcc": 0.9999854393569472,
+    "h8_nrmse": 0.005564666411166722,
+    "h12_pcc": 0.999984497341667,
+    "h12_nrmse": 0.00557343607291013,
+    "enc_pcc": 0.9999637816057361,
+    "enc_nrmse": 0.009015047509740701,
+    "logits_pcc": 0.9999794871338672,
+    "logits_nrmse": 0.006941721402630792,
+    "frames_agreement": 0.9971077368040492
+   }
+  },
+  "g14": {
+   "device": {
+    "sub_pcc": 0.9999901849802569,
+    "sub_nrmse": 0.004470281885900439,
+    "h4_pcc": 0.9999980949812316,
+    "h4_nrmse": 0.0021652225572494272,
+    "h8_pcc": 0.9999975074156994,
+    "h8_nrmse": 0.002472705900602603,
+    "h12_pcc": 0.9999976393521638,
+    "h12_nrmse": 0.002508201696707975,
+    "enc_pcc": 0.9999904953754178,
+    "enc_nrmse": 0.0043797432953819855,
+    "logits_pcc": 0.9999897461542806,
+    "logits_nrmse": 0.004668526874683464,
+    "frames_agreement": 1.0
+   },
+   "bf16": {
+    "sub_pcc": 0.9999887968566997,
+    "sub_nrmse": 0.0047422831955633,
+    "h4_pcc": 0.9999804394675345,
+    "h4_nrmse": 0.006311544677971373,
+    "h8_pcc": 0.9999841286778127,
+    "h8_nrmse": 0.0058063112160359216,
+    "h12_pcc": 0.9999835753416908,
+    "h12_nrmse": 0.0057398349911114855,
+    "enc_pcc": 0.9999607980095648,
+    "enc_nrmse": 0.009316332671337439,
+    "logits_pcc": 0.9999767458038359,
+    "logits_nrmse": 0.007163952788049233,
+    "frames_agreement": 0.9964961457603364
+   }
+  },
+  "g15": {
+   "device": {
+    "sub_pcc": 0.9999905058163525,
+    "sub_nrmse": 0.004456343620792467,
+    "h4_pcc": 0.9999984079284041,
+    "h4_nrmse": 0.002044566631360444,
+    "h8_pcc": 0.9999980070289199,
+    "h8_nrmse": 0.0022890423067162386,
+    "h12_pcc": 0.9999979608440585,
+    "h12_nrmse": 0.002371378854458007,
+    "enc_pcc": 0.9999906686728466,
+    "enc_nrmse": 0.004330461684855105,
+    "logits_pcc": 0.9999899318106253,
+    "logits_nrmse": 0.004612523239602873,
+    "frames_agreement": 0.9957912457912458
+   },
+   "bf16": {
+    "sub_pcc": 0.9999893492722475,
+    "sub_nrmse": 0.004651152576028224,
+    "h4_pcc": 0.9999797825503611,
+    "h4_nrmse": 0.0064464134244800395,
+    "h8_pcc": 0.9999836871506544,
+    "h8_nrmse": 0.005882469447760799,
+    "h12_pcc": 0.999980307410228,
+    "h12_nrmse": 0.006282358797680473,
+    "enc_pcc": 0.9999112801571526,
+    "enc_nrmse": 0.01368571125447773,
+    "logits_pcc": 0.9999338440548583,
+    "logits_nrmse": 0.011825393732911733,
+    "frames_agreement": 0.9941077441077442
+   }
+  },
+  "g16": {
+   "device": {
+    "sub_pcc": 0.9999901153255055,
+    "sub_nrmse": 0.004482423100018097,
+    "h4_pcc": 0.9999984867665938,
+    "h4_nrmse": 0.002000694288573158,
+    "h8_pcc": 0.9999982278031669,
+    "h8_nrmse": 0.0021688027227217198,
+    "h12_pcc": 0.9999980966683985,
+    "h12_nrmse": 0.0022758833344737823,
+    "enc_pcc": 0.9999919831581948,
+    "enc_nrmse": 0.004009578657836965,
+    "logits_pcc": 0.9999905467584543,
+    "logits_nrmse": 0.0044759028589945234,
+    "frames_agreement": 0.9981998199819982
+   },
+   "bf16": {
+    "sub_pcc": 0.999988968201561,
+    "sub_nrmse": 0.004703367291774992,
+    "h4_pcc": 0.9999810143067926,
+    "h4_nrmse": 0.006248717899027749,
+    "h8_pcc": 0.9999848213002596,
+    "h8_nrmse": 0.005661874169838566,
+    "h12_pcc": 0.9999841636768064,
+    "h12_nrmse": 0.005632850056314696,
+    "enc_pcc": 0.9999638310206374,
+    "enc_nrmse": 0.00894214282213494,
+    "logits_pcc": 0.9999780745970378,
+    "logits_nrmse": 0.007005266759970306,
+    "frames_agreement": 0.9981998199819982
+   }
+  }
+ },
+ "transcripts": {
+  "fp32": {
+   "g01": "EXAM TYPE] {colon} Chest radiograph, two views {period} [FINDINGS] {colon} The lungs are clear {period} The cardiac silhouette is normal in size {period} No pleural effusion or pneumothorax {period}</s>",
+   "g02": "HIEF COMPLAINT] {colon} Shortness of breath {period} A 71-year-old woman with heart failure reports ofth the knee and ankle swelling for five days {period}</s>",
+   "g03": "urrent meEdicCationIOs] A metformin 500 mg twice daily, amlodipine 5 mg daily, and rosuvastatin 10 mg at night. She has no known drug allergies.</s>",
+   "g04": "FINDINGS] {colon} There is a 4 mm nonobstructing calculus in the lower pole of the right kidney {period} No hydronephrosis {period} The urinary bladder is unremarkable {period}</s>",
+   "g05": "SESSMENT AND PLAN] {colon} Type two diabetes with a hemoglobin A1c of 8.4% {period} Increase semmaglutide and arrange a retinal examination {period}</s>",
+   "g06": " examination, the abdomen is soft with tenderness in the left lower quadrant. There is no rebound or guarding. Temperature is 38.1 degree Celsius.</s>",
+   "g07": "MPRESSION] {colon} Acute nondisplaced fracture of the distal radius {period} No dislocation {period} Recommend orthopedic followup and repeat films in 10 days {period}</s>",
+   "g08": "patient denies headache, blurred vision, or focal weakness. Cranial nerves two through 12 are intact and gait is steady.</s>",
+   "g09": "OROCEDURE] {colon} Upper endoscopy {period} The esophagus showed grade three erosive esophagitis {period} Biopsies were taken from the gastric antrum to test for Helicobacter pylori {period}</s>",
+   "g10": "chocardiogram shows a left ventricular ejection fraction of 35% with global hypokinesis. There is moderate mitral regurgitation.</s>",
+   "g11": "Followup visit for hypothyroidism. TSH is 6.2, so we will increase levothyroxine to 88 mcg daily and recheck in six weeks.</s>",
+   "g12": "DISCHARGE INSTRUCTIONS] {colon} Keep the incision dry for 48 hours {period} Take acetaminophen for pain {period} Return for fever, spreading, redness or drainage {period}</s>",
+   "g13": "[EXAM TYPE] {colon} CT head without contrast {period} [INDICATION] {colon} Fall from standing height while taking warfarin {period} [TECHNIQUE] {colon} Axial images were obtained from the skull base to the vertex {period} [FINDINGS] {colon} There is no acute intracranial hemorrhage {period} No mass effect or midline shift {period} Gray-white matter differentiation is preserved {period} There are mild chronic small vessel ischemic changes in the periventricular white matter {period} The ventricles and sulci are prominent in keeping with age {period} The paranasal sinuses and mastoid air cells are clear {period} There is a small right parietal scalp hematoma without an underlying skull fracture {period} {new paragraph} [IMPRESSION] {colon} No acute intracranial abnormality {period} Right parietal scalp hematoma {period}</s>",
+   "g14": "is a 66-year-old man with chronic obstructive pulmonary disease seen for worsening cough. Over the past four days, the sputum has become thicker and turn yellow and he needs his rescue inhaler every three hours. He quit smoking last year. After 40 years, he has had two similar episodes since Januy, one of which needed a short hospital stay. On examination, please speaks in full sentences. The respiratory rate is 22 and the oxygen saturation is 91% on room air. There are scattered expiratory wheezes at both lung bases. The chest radiograph shows hyperinflation without a focal consolidation. The plan is prednisone 40 mg for five days, doxycycline for seven days. Schedued nebulized ipratropium and albuterol and a followup call in 48 hours.</s>",
+   "g15": "PERATIVE NOTE] {colon} Laparoscopic appendectomy {period} [PREOPERATIVE DIAGNOSIS] {colon} Acute appendicitis {period} [ANESTHESIA] {colon} General {period} The abdomen was entered through an umbilical port and pneumoperitoneum was established {period} The appendix was inflamed, but not perforated {period} The mesappendix was divided with an energy device {period} The base was secured with two endoscopic loops and divided {period} The specimen was removed in a retrieval bag {period} Hemostasis was confirmed {period} Estimated blood loss was 10 mL {period} The patient was taken to recovery in stable condition {period}</s>",
+   "g16": "da, I saw a7-year-old child with three days of cough, runny nose, and low-grade fever. She is drinking well and playing normally. There is no increased work of breathing. The oxygen saturation is 98% on room air. Both eardrums are pearly and mobile. The throat is mildly red and the lungs are clear without wheeze or crackles. This looks like a viral upper respiratory infection. I advised fluids, saline drops, and acetaminophen for discomfort. Antibiotics are not indicated. Her mother should bring her back if the fever lasts more than five days. If breathing becomes fast or labored or if she stops drinking.</s>"
+  },
+  "bf16": {
+   "g01": "EXAM TYPE] {colon} Chest radiograph, two views {period} [FINDINGS] {colon} The lungs are clear {period} The cardiac silhouette is normal in size {period} No pleural effusion or pneumothorax {period}</s>",
+   "g02": "[HIEF COMPLAINT] {colon} Shortness of breath {period} A 71-year-old woman with heart failure reports ofth the knee and ankle swelling for five days {period}</s>",
+   "g03": "urrent meEdicCationIs] A metformin 500 mg twice daily, amlodipine 5 mg daily, and rosuvastatin 10 mg at night. She has no known drug allergies.</s>",
+   "g04": "FINDINGS] {colon} There is a 4 mm nonobstructing calculus in the lower pole of the right kidney {period} No hydronephrosis {period} The urinary bladder is unremarkable {period}</s>",
+   "g05": "SESSMENT AND PLAN] {colon} Type two diabetes with a hemoglobin A1c of 8.4% {period} Increase semmaglutide and arrange a retinal examination {period}</s>",
+   "g06": " examination, the abdomen is soft with tenderness in the left lower quadrant. There is no rebound or guarding. Temperature is 38.1 degree Celsius.</s>",
+   "g07": "MPRESSION] {colon} Acute nondisplaced fracture of the distal radius {period} No dislocation {period} Recommend orthopedic followup and repeat films in 10 days {period}</s>",
+   "g08": "patient denies headache, blurred vision, or focal weakness. Cranial nerves two through 12 are intact and gait is steady.</s>",
+   "g09": "OROCEDURE] {colon} Upper endoscopy {period} The esophagus showed grade three erosive esophagitis {period} Biopsies were taken from the gastric antrum to test for Helicobacter pylori {period}</s>",
+   "g10": "chocardiogram shows a left ventricular ejection fraction of 35% with global hypokinesis. There is moderate mitral regurgitation.</s>",
+   "g11": "Followup visit for hypothyroidism. TSH is 6.2, so we will increase levothyroxine to 88 mcg daily and recheck in six weeks.</s>",
+   "g12": "DISCHARGE INSTRUCTIONS] {colon} Keep the incision dry for 48 hours {period} Take acetaminophen for pain {period} Return for fever, spreading, redness or drainage {period}</s>",
+   "g13": "[EXAM TYPE] {colon} CT head without contrast {period} [INDICATION] {colon} Fall from standing height while taking warfarin {period} [TECHNIQUE] {colon} Axial images were obtained from the skull base to the vertex {period} [FINDINGS] {colon} There is no acute intracranial hemorrhage {period} No mass effect or midline shift {period} Gray-white matter differentiation is preserved {period} There are mild chronic small vessel ischemic changes in the periventricular white matter {period} The ventricles and sulci are prominent in keeping with age {period} The paranasal sinuses and mastoid air cells are clear {period} There is a small right parietal scalp hematoma without an underlying skull fracture {period} {new paragraph} [IMPRESSION] {colon} No acute intracranial abnormality {period} Right parietal scalp hematoma {period}</s>",
+   "g14": "is a 66-year-old man with chronic obstructive pulmonary disease seen for worsening cough. Over the past four days, the sputum has become thicker and turn yellow and he needs his rescue inhaler every three hours. He quit smoking last year. After 40 years, he has had two similar episodes since Januy, one of which needed a short hospital stay. On examination, please speaks in full sentences. The respiratory rate is 22 and the oxygen saturation is 91% on room air. There are scattered expiratory wheezes at both lung bases. The chest radiograph shows hyperinflation without a focal consolidation. The plan is prednisone 40 mg for five days, doxycycline for seven days. Schedued nebulized ipratropium and albuterol and a followup call in 48 hours.</s>",
+   "g15": "PERATIVE NOTE] {colon} Laparoscopic appendectomy {period} [PREOPERATIVE DIAGNOSIS] {colon} Acute appendicitis {period} [ANESTHESIA] {colon} General {period} The abdomen was entered through an umbilical port and pneumoperitoneum was established {period} The appendix was inflamed, but not perforated {period} The mesappendix was divided with an energy device {period} The base was secured with two endoscopic loops and divided {period} The specimen was removed in a retrieval bag {period} Hemostasis was confirmed {period} Estimated blood loss was 10 mL {period} The patient was taken to recovery in stable condition {period}</s>",
+   "g16": "da, I saw a7-year-old child with three days of cough, runny nose, and low-grade fever. She is drinking well and playing normally. There is no increased work of breathing. The oxygen saturation is 98% on room air. Both eardrums are pearly and mobile. The throat is mildly red and the lungs are clear without wheeze or crackles. This looks like a viral upper respiratory infection. I advised fluids, saline drops, and acetaminophen for discomfort. Antibiotics are not indicated. Her mother should bring her back if the fever lasts more than five days. If breathing becomes fast or labored or if she stops drinking.</s>"
+  },
+  "device": {
+   "g01": "EXAM TYPE] {colon} Chest radiograph, two views {period} [FINDINGS] {colon} The lungs are clear {period} The cardiac silhouette is normal in size {period} No pleural effusion or pneumothorax {period}</s>",
+   "g02": "HIEF COMPLAINT] {colon} Shortness of breath {period} A 71-year-old woman with heart failure reports ofth the knee and ankle swelling for five days {period}</s>",
+   "g03": "urrent meEdicCationIOs] A metformin 500 mg twice daily, amlodipine 5 mg daily, and rosuvastatin 10 mg at night. She has no known drug allergies.</s>",
+   "g04": "FINDINGS] {colon} There is a 4 mm nonobstructing calculus in the lower pole of the right kidney {period} No hydronephrosis {period} The urinary bladder is unremarkable {period}</s>",
+   "g05": "SESSMENT AND PLAN] {colon} Type two diabetes with a hemoglobin A1c of 8.4% {period} Increase semmaglutide and arrange a retinal examination {period}</s>",
+   "g06": " examination, the abdomen is soft with tenderness in the left lower quadrant. There is no rebound or guarding. Temperature is 38.1 degree Celsius.</s>",
+   "g07": "MPRESSION] {colon} Acute nondisplaced fracture of the distal radius {period} No dislocation {period} Recommend orthopedic followup and repeat films in 10 days {period}</s>",
+   "g08": "patient denies headache, blurred vision, or focal weakness. Cranial nerves two through 12 are intact and gait is steady.</s>",
+   "g09": "OROCEDURE] {colon} Upper endoscopy {period} The esophagus showed grade three erosive esophagitis {period} Biopsies were taken from the gastric antrum to test for Helicobacter pylori {period}</s>",
+   "g10": "chocardiogram shows a left ventricular ejection fraction of 35% with global hypokinesis. There is moderate mitral regurgitation.</s>",
+   "g11": "Followup visit for hypothyroidism. TSH is 6.2, so we will increase levothyroxine to 88 mcg daily and recheck in six weeks.</s>",
+   "g12": "DISCHARGE INSTRUCTIONS] {colon} Keep the incision dry for 48 hours {period} Take acetaminophen for pain {period} Return for fever, spreading, redness or drainage {period}</s>",
+   "g13": "[EXAM TYPE] {colon} CT head without contrast {period} [INDICATION] {colon} Fall from standing height while taking warfarin {period} [TECHNIQUE] {colon} Axial images were obtained from the skull base to the vertex {period} [FINDINGS] {colon} There is no acute intracranial hemorrhage {period} No mass effect or midline shift {period} Gray-white matter differentiation is preserved {period} There are mild chronic small vessel ischemic changes in the periventricular white matter {period} The ventricles and sulci are prominent in keeping with age {period} The paranasal sinuses and mastoid air cells are clear {period} There is a small right parietal scalp hematoma without an underlying skull fracture {period} {new paragraph} [IMPRESSION] {colon} No acute intracranial abnormality {period} Right parietal scalp hematoma {period}</s>",
+   "g14": "is a 66-year-old man with chronic obstructive pulmonary disease seen for worsening cough. Over the past four days, the sputum has become thicker and turn yellow and he needs his rescue inhaler every three hours. He quit smoking last year. After 40 years, he has had two similar episodes since Januy, one of which needed a short hospital stay. On examination, please speaks in full sentences. The respiratory rate is 22 and the oxygen saturation is 91% on room air. There are scattered expiratory wheezes at both lung bases. The chest radiograph shows hyperinflation without a focal consolidation. The plan is prednisone 40 mg for five days, doxycycline for seven days. Schedued nebulized ipratropium and albuterol and a followup call in 48 hours.</s>",
+   "g15": "PERATIVE NOTE] {colon} Laparoscopic appendectomy {period} [PREOPERATIVE DIAGNOSIS] {colon} Acute appendicitis {period} [ANESTHESIA] {colon} General {period} The abdomen was entered through an umbilical port and pneumoperitoneum was established {period} The appendix was inflamed, but not perforated {period} The mesappendix was divided with an energy device {period} The base was secured with two endoscopic loops and divided {period} The specimen was removed in a retrieval bag {period} Hemostasis was confirmed {period} Estimated blood loss was 10 mL {period} The patient was taken to recovery in stable condition {period}</s>",
+   "g16": "da, I saw a7-year-old child with three days of cough, runny nose, and low-grade fever. She is drinking well and playing normally. There is no increased work of breathing. The oxygen saturation is 98% on room air. Both eardrums are pearly and mobile. The throat is mildly red and the lungs are clear without wheeze or crackles. This looks like a viral upper respiratory infection. I advised fluids, saline drops, and acetaminophen for discomfort. Antibiotics are not indicated. Her mother should bring her back if the fever lasts more than five days. If breathing becomes fast or labored or if she stops drinking.</s>"
+  }
+ },
+ "wer_vs_dictated_text": {
+  "fp32": 0.06438356164383562,
+  "bf16": 0.06438356164383562,
+  "device": 0.06438356164383562
+ },
+ "items_whose_words_differ_from_fp32": {
+  "bf16": [
+   "g03"
+  ],
+  "device": []
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "chunk_audio_s": 20.0,
+ "boundary": "features + encoder + CTC head + argmax readback, batch 1",
+ "ms": {
+  "total": {
+   "n": 200,
+   "p50_ms": 23.912,
+   "p90_ms": 24.065,
+   "min_ms": 23.778,
+   "max_ms": 24.274,
+   "mean_ms": 23.929,
+   "p99_ms": 24.216
+  },
+  "features_host": {
+   "n": 200,
+   "p50_ms": 2.461,
+   "p90_ms": 2.61,
+   "min_ms": 2.345,
+   "max_ms": 2.812,
+   "mean_ms": 2.485,
+   "p99_ms": 2.79
+  },
+  "upload": {
+   "n": 200,
+   "p50_ms": 0.411,
+   "p90_ms": 0.431,
+   "min_ms": 0.348,
+   "max_ms": 0.457,
+   "mean_ms": 0.409,
+   "p99_ms": 0.45
+  },
+  "device": {
+   "n": 200,
+   "p50_ms": 20.956,
+   "p90_ms": 20.97,
+   "min_ms": 20.928,
+   "max_ms": 20.989,
+   "mean_ms": 20.957,
+   "p99_ms": 20.987
+  },
+  "readback": {
+   "n": 200,
+   "p50_ms": 0.074,
+   "p90_ms": 0.099,
+   "min_ms": 0.067,
+   "max_ms": 0.149,
+   "mean_ms": 0.078,
+   "p99_ms": 0.112
+  }
+ },
+ "whole_recordings": {
+  "audio_s": 139.4,
+  "wall_s": 0.2535,
+  "audio_s_per_wall_s": 549.9
+ },
+ "loadavg_before_after": [
+  [
+   2.37939453125,
+   5.41259765625,
+   7.830078125
+  ],
+  [
+   2.55517578125,
+   5.34912109375,
+   7.783203125
+  ]
+ ],
+ "cpus": 16
+}

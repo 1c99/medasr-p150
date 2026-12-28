@@ -1,0 +1,148 @@
+{
+ "schema": "tt-med/reference-manifest/v2",
+ "port": "medasr-p150",
+ "port_commit": "7f6c00d09cff9b6a929f53a03d0255dd500ba35f",
+ "host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX2",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "ONEDNN_MAX_CPU_ISA": "AVX2",
+   "OMP_NUM_THREADS": "8",
+   "MKL_NUM_THREADS": "8"
+  },
+  "deviations": []
+ },
+ "entries": [
+  {
+   "role": "fp32",
+   "sample": "sub",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_fp32_sub.pt",
+   "sha256": "7cce766ccd7174824fb18ecf66a2211106dd9d4e4a17a192b6eb078531489dcc",
+   "bytes": 16676428,
+   "tensor_sha256": "4390b73f9f8a130fba6d1ca661ed35f39a4a895eb604934c292c52454b2ff5c6"
+  },
+  {
+   "role": "fp32",
+   "sample": "h4",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_fp32_h4.pt",
+   "sha256": "f7998b741594e1e0799851e46e049f7f8f69a89a53c8bd077799590755a5dd0b",
+   "bytes": 16676421,
+   "tensor_sha256": "679bf6472c48d220a48335158169a7c2959b0ca809ec0cf411f879fb11cd423e"
+  },
+  {
+   "role": "fp32",
+   "sample": "h8",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_fp32_h8.pt",
+   "sha256": "57570c86f0a88db46df66458b3878156c9c1e43415af7d84e756dc9862b45414",
+   "bytes": 16676421,
+   "tensor_sha256": "510dc793a7b6b27c3e442a0f721362fb7b894d9b1c7d4ec60f677bf29d329ccf"
+  },
+  {
+   "role": "fp32",
+   "sample": "h12",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_fp32_h12.pt",
+   "sha256": "258bbd0af51729b7f9ff493b942bb6e306e71598de61663dd9446df9508e4082",
+   "bytes": 16676428,
+   "tensor_sha256": "6b2e5568cff82f902ed9372e9b05c52e251e0d8c9229976c975f20eb999a8acf"
+  },
+  {
+   "role": "fp32",
+   "sample": "enc",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_fp32_enc.pt",
+   "sha256": "ae4cc911a4dffc1e1a8843db58d66acef58bd7763a78f380df82f3861818ac1e",
+   "bytes": 16676428,
+   "tensor_sha256": "28a337cf0eee3ff35a8a0730a280a74904db056e6b927dbbe078e47c8463266d"
+  },
+  {
+   "role": "fp32",
+   "sample": "logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_fp32_logits.pt",
+   "sha256": "2770126303f09c4eef314c8244a848be7ef2e489b8e6e8f1b2ec9ce10d89ea53",
+   "bytes": 16676449,
+   "tensor_sha256": "b88cfcc76d9c9b9cd6676823897e6797deaf845ff0c5c2afe13d13396e996aca"
+  },
+  {
+   "role": "bf16",
+   "sample": "sub",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_bf16_sub.pt",
+   "sha256": "9a9e62f174ae151bb76d7c3a7b6efffb4499aad3d5170ef5a685215afce3696e",
+   "bytes": 16676428,
+   "tensor_sha256": "747f5843348df56e493c1da2979c29ff4448560433a35d5f5f9ae5eaac9b9122"
+  },
+  {
+   "role": "bf16",
+   "sample": "h4",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_bf16_h4.pt",
+   "sha256": "603164e5852e475570b23fb82ace688cc10463a1aa98faf24925a3b54430b279",
+   "bytes": 16676421,
+   "tensor_sha256": "1e2c5d94c65bfe27dc559b45837dfe694afe4dab4bc6e7493e7b4ce268748f24"
+  },
+  {
+   "role": "bf16",
+   "sample": "h8",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_bf16_h8.pt",
+   "sha256": "2db960bcf4fd052aadf85bb630c03d0f2411f31427325138d78902ad5bbced07",
+   "bytes": 16676421,
+   "tensor_sha256": "a6ae675d117486093e0ea803f1c521fd290a7abae916fd0697249bd51407b529"
+  },
+  {
+   "role": "bf16",
+   "sample": "h12",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_bf16_h12.pt",
+   "sha256": "eb6235a9f67af540eac65c81c652f33d9d0894ba3418b323d2a4783e79eb5928",
+   "bytes": 16676428,
+   "tensor_sha256": "ed4dcaeccbbdb2e234d44d07fb7dc7dfe99efb87ca4abcd84e860090950dcfb7"
+  },
+  {
+   "role": "bf16",
+   "sample": "enc",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_bf16_enc.pt",
+   "sha256": "0e85f9364234c040477f1ff56bfe9df8779b295b3804f3a4bc0c60498bbcf5ce",
+   "bytes": 16676428,
+   "tensor_sha256": "77c9e79b8adb386caa276bae3adbbe6b17e53fade58c2574e6e9df98a8081317"
+  },
+  {
+   "role": "bf16",
+   "sample": "logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "ref_bf16_logits.pt",
+   "sha256": "9072134f28301ddfbb7289c03af86039aad31511d894ff8865a23bf3edb8978b",
+   "bytes": 16676449,
+   "tensor_sha256": "223922f8403847c44246621e7ee9e663932559f5d83ce21b5b623c3c890b8651"
+  }
+ ]
+}

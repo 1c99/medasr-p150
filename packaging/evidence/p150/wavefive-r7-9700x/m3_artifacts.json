@@ -1,0 +1,87 @@
+{
+ "m3_device.log": {
+  "bytes": 18,
+  "sha256": "1c3de1c716674997500af5ed5e039450b6316581ce2566d612164d9d3899a5b9",
+  "modified": "2026-12-26T02:00:29+09:00"
+ },
+ "m3_device.pt": {
+  "bytes": 100090187,
+  "sha256": "e6aeb57516ff0cbdf58aa72691296356dd1795c6c4661d5545469c541dfaa99e",
+  "modified": "2026-12-26T02:00:29+09:00"
+ },
+ "m3_refs.log": {
+  "bytes": 636,
+  "sha256": "fb6284dfb3bc32154b0d5c4e3ac8aa0443ba725bb371ed64d408238f81731e1d",
+  "modified": "2026-12-26T01:50:22+09:00"
+ },
+ "m3_score.json": {
+  "bytes": 36132,
+  "sha256": "ad0043ea0b02fbdd1c1f40ddfbaf842fdf5260ca2e77fba69e3729dc3136575b",
+  "modified": "2026-12-26T02:02:51+09:00"
+ },
+ "ref_bf16_enc.pt": {
+  "bytes": 16676428,
+  "sha256": "0e85f9364234c040477f1ff56bfe9df8779b295b3804f3a4bc0c60498bbcf5ce",
+  "modified": "2026-12-26T01:50:22+09:00"
+ },
+ "ref_bf16_h12.pt": {
+  "bytes": 16676428,
+  "sha256": "eb6235a9f67af540eac65c81c652f33d9d0894ba3418b323d2a4783e79eb5928",
+  "modified": "2026-12-26T01:50:21+09:00"
+ },
+ "ref_bf16_h4.pt": {
+  "bytes": 16676421,
+  "sha256": "603164e5852e475570b23fb82ace688cc10463a1aa98faf24925a3b54430b279",
+  "modified": "2026-12-26T01:50:21+09:00"
+ },
+ "ref_bf16_h8.pt": {
+  "bytes": 16676421,
+  "sha256": "2db960bcf4fd052aadf85bb630c03d0f2411f31427325138d78902ad5bbced07",
+  "modified": "2026-12-26T01:50:21+09:00"
+ },
+ "ref_bf16_logits.pt": {
+  "bytes": 16676449,
+  "sha256": "9072134f28301ddfbb7289c03af86039aad31511d894ff8865a23bf3edb8978b",
+  "modified": "2026-12-26T01:50:22+09:00"
+ },
+ "ref_bf16_sub.pt": {
+  "bytes": 16676428,
+  "sha256": "9a9e62f174ae151bb76d7c3a7b6efffb4499aad3d5170ef5a685215afce3696e",
+  "modified": "2026-12-26T01:50:21+09:00"
+ },
+ "ref_fp32_enc.pt": {
+  "bytes": 16676428,
+  "sha256": "ae4cc911a4dffc1e1a8843db58d66acef58bd7763a78f380df82f3861818ac1e",
+  "modified": "2026-12-26T01:49:12+09:00"
+ },
+ "ref_fp32_h12.pt": {
+  "bytes": 16676428,
+  "sha256": "258bbd0af51729b7f9ff493b942bb6e306e71598de61663dd9446df9508e4082",
+  "modified": "2026-12-26T01:49:12+09:00"
+ },
+ "ref_fp32_h4.pt": {
+  "bytes": 16676421,
+  "sha256": "f7998b741594e1e0799851e46e049f7f8f69a89a53c8bd077799590755a5dd0b",
+  "modified": "2026-12-26T01:49:12+09:00"
+ },
+ "ref_fp32_h8.pt": {
+  "bytes": 16676421,
+  "sha256": "57570c86f0a88db46df66458b3878156c9c1e43415af7d84e756dc9862b45414",
+  "modified": "2026-12-26T01:49:12+09:00"
+ },
+ "ref_fp32_logits.pt": {
+  "bytes": 16676449,
+  "sha256": "2770126303f09c4eef314c8244a848be7ef2e489b8e6e8f1b2ec9ce10d89ea53",
+  "modified": "2026-12-26T01:49:12+09:00"
+ },
+ "ref_fp32_sub.pt": {
+  "bytes": 16676428,
+  "sha256": "7cce766ccd7174824fb18ecf66a2211106dd9d4e4a17a192b6eb078531489dcc",
+  "modified": "2026-12-26T01:49:12+09:00"
+ },
+ "reference_manifest.v2.json": {
+  "bytes": 4330,
+  "sha256": "b1f51ce7b4424983391135a38e2db441d95504535cdcfbd9ee057ce0bdc5620a",
+  "modified": "2026-12-26T01:50:22+09:00"
+ }
+}

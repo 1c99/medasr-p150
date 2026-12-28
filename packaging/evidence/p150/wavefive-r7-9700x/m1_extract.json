@@ -1,0 +1,64 @@
+{
+ "source": "m1.json of the port's development check (docs/M1.md), without the model's two transcripts of Google's test_audio.wav; the full file stays in the development record",
+ "source_sha256": "85888d5e703d9c3b04a211bfa90fd4a5b6a191a152b57866fcfd82b725cd4fcb",
+ "left_out": "The model's transcripts (float32 and bfloat16) of Google's test_audio.wav, a file of the gated google/medasr repository.",
+ "check_release": [],
+ "host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX2",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "ONEDNN_MAX_CPU_ISA": "AVX2",
+   "OMP_NUM_THREADS": "8",
+   "MKL_NUM_THREADS": "8"
+  },
+  "deviations": []
+ },
+ "dtypes": {
+  "float32": {
+   "chunks": 11,
+   "outputs_per_chunk": 6,
+   "differences": [],
+   "transcripts": {
+    "d01": "IEF COMPLAINT] {colon} Right knee pain {period} A 34-year-old runner reports swelling after a twisting injury last week {period} There is no locking or instability {period}</s>",
+    "d02": "INDINGS] {colon} The thyroid gland is mildly enlarged {period} A nodule in the left lobe measures 9 mm {period} No suspicious cervical lymph nodes {period}</s>",
+    "d03": "SESSMENT AND PLAN] {colon} Iron deeficiency anemia {period} Starp ferrous sulfate 325 mg every other day and repeat the blood count in eight weeks {period}</s>",
+    "d04": "AST MEDICAL HISTORY] Includes asthma, gastroesophageal reflux, and migraine. [CURRENT MEDICATIONS] Are budesonide, omeprazole, and sumatriptan as needed.</s>",
+    "d05": "perative note {colon} Open inguinal hernia repair with mesh {period} B high inguinal nerve was identified and preserved {period} Counts were correct {period}</s>",
+    "d06": "[XAM TYPE] {colon} MRI lumbar spine without contrast {period} [INDICATION] {colon} Low back pain radiating to the left leg for three months {period} [TECHNIQUE] {colon} Sagittal and axial T1 and T2 weighted images {period} [FINDINGS] {colon} Vertebral body heights are preserved {period} There is disc desiccation at L4-L5 and L5-S1 {period} At L4-L5, there is a left paracentral disc protrusion that contacts the descending L5 nerve root {period} The central canal is mildly narrowed {period} The conus medullaris ends at L1 and has normal signal {period} {new paragraph} [IMPRESSION] {colon} Left paracentral disc protrusion at L4-L5 with contact of the left L5 nerve root {period} Mild degenerative disc disease at L5-S1 {period}</s>"
+   }
+  },
+  "bfloat16": {
+   "chunks": 11,
+   "outputs_per_chunk": 6,
+   "differences": [],
+   "transcripts": {
+    "d01": "IEF COMPLAINT] {colon} Right knee pain {period} A 34-year-old runner reports swelling after a twisting injury last week {period} There is no locking or instability {period}</s>",
+    "d02": "INDINGS] {colon} The thyroid gland is mildly enlarged {period} A nodule in the left lobe measures 9 mm {period} No suspicious cervical lymph nodes {period}</s>",
+    "d03": "SESSMENT AND PLAN] {colon} Iron deeficiency anemia {period} Starp ferrous sulfate 325 mg every other day and repeat the blood count in eight weeks {period}</s>",
+    "d04": "AST MEDICAL HISTORY] Includes asthma, gastroesophageal reflux, and migraine. [CURRENT MEDICATIONS] Are budesonide, omeprazole, and sumatriptan as needed.</s>",
+    "d05": "perative note {colon} Open inguinal hernia repair with mesh {period} Bh inguinal nerve was identified and preserved {period} Counts were correct {period}</s>",
+    "d06": "[XAM TYPE] {colon} MRI lumbar spine without contrast {period} [INDICATION] {colon} Low back pain radiating to the left leg for three months {period} [TECHNIQUE] {colon} Sagittal and axial T1 and T2 weighted images {period} [FINDINGS] {colon} Vertebral body heights are preserved {period} There is disc desiccation at L4-L5 and L5-S1 {period} At L4-L5, there is a left paracentral disc protrusion that contacts the descending L5 nerve root {period} The central canal is mildly narrowed {period} The conus medullaris ends at L1 and has normal signal {period} {new paragraph} [IMPRESSION] {colon} Left paracentral disc protrusion at L4-L5 with contact of the left L5 nerve root {period} Mild degenerative disc disease at L5-S1 {period}</s>"
+   }
+  }
+ },
+ "words_equal_to_pipeline_fp32": {
+  "d01": true,
+  "d02": true,
+  "d03": true,
+  "d04": true,
+  "d05": true,
+  "d06": true,
+  "test_audio": true
+ }
+}

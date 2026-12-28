@@ -1,0 +1,4 @@
+not quiet median total ms {'n': 200, 'p50_ms': 23.144, 'p90_ms': 23.729, 'min_ms': 22.789, 'max_ms': 24.039, 'mean_ms': 23.271, 'p99_ms': 24.01}
+not quiet median total ms {'n': 200, 'p50_ms': 23.118, 'p90_ms': 23.685, 'min_ms': 22.802, 'max_ms': 23.993, 'mean_ms': 23.234, 'p99_ms': 23.942}
+not quiet median total ms {'n': 200, 'p50_ms': 23.056, 'p90_ms': 23.525, 'min_ms': 22.844, 'max_ms': 23.983, 'mean_ms': 23.134, 'p99_ms': 23.863}
+RC=0

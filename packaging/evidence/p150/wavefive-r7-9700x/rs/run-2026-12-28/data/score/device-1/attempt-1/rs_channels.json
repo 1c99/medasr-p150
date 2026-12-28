@@ -1,0 +1,267 @@
+{
+ "label": "per channel, reported, not the gate",
+ "channels": {
+  "doctor": {
+   "items_pooled": 114,
+   "rows": [
+    {
+     "key": "sub_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 1.7452663319428297e-05,
+     "e_ref": 1.8535217039761243e-05,
+     "bound": 3.780282555964186e-05,
+     "reason": "d_device 1.74527e-05 <= 1.5 * 1.85352e-05 + 1e-05"
+    },
+    {
+     "key": "sub_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.005982501726772831,
+     "e_ref": 0.006117305024823926,
+     "bound": 0.01117595753723589,
+     "reason": "d_device 0.0059825 <= 1.5 * 0.00611731 + 0.002"
+    },
+    {
+     "key": "h4_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 3.0081749905486177e-06,
+     "e_ref": 1.95156118436568e-05,
+     "bound": 3.92734177654852e-05,
+     "reason": "d_device 3.00817e-06 <= 1.5 * 1.95156e-05 + 1e-05"
+    },
+    {
+     "key": "h4_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.0026261536997781183,
+     "e_ref": 0.006287543726473394,
+     "bound": 0.01143131558971009,
+     "reason": "d_device 0.00262615 <= 1.5 * 0.00628754 + 0.002"
+    },
+    {
+     "key": "h8_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 7.750891074409516e-06,
+     "e_ref": 2.527265860607919e-05,
+     "bound": 4.7908987909118784e-05,
+     "reason": "d_device 7.75089e-06 <= 1.5 * 2.52727e-05 + 1e-05"
+    },
+    {
+     "key": "h8_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.004081662806706295,
+     "e_ref": 0.007246755657361112,
+     "bound": 0.01287013348604167,
+     "reason": "d_device 0.00408166 <= 1.5 * 0.00724676 + 0.002"
+    },
+    {
+     "key": "h12_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 9.563830190573164e-06,
+     "e_ref": 2.3842714667932086e-05,
+     "bound": 4.576407200189813e-05,
+     "reason": "d_device 9.56383e-06 <= 1.5 * 2.38427e-05 + 1e-05"
+    },
+    {
+     "key": "h12_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.004566512466734008,
+     "e_ref": 0.006948450516728888,
+     "bound": 0.012422675775093333,
+     "reason": "d_device 0.00456651 <= 1.5 * 0.00694845 + 0.002"
+    },
+    {
+     "key": "enc_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 5.0710559550304346e-05,
+     "e_ref": 9.263799203751422e-05,
+     "bound": 0.00014895698805627132,
+     "reason": "d_device 5.07106e-05 <= 1.5 * 9.2638e-05 + 1e-05"
+    },
+    {
+     "key": "enc_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.010098285606750485,
+     "e_ref": 0.013786154551400974,
+     "bound": 0.022679231827101458,
+     "reason": "d_device 0.0100983 <= 1.5 * 0.0137862 + 0.002"
+    },
+    {
+     "key": "logits_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 5.139324003244905e-05,
+     "e_ref": 7.562319724585542e-05,
+     "bound": 0.00012343479586878313,
+     "reason": "d_device 5.13932e-05 <= 1.5 * 7.56232e-05 + 1e-05"
+    },
+    {
+     "key": "logits_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.010218728629061313,
+     "e_ref": 0.012546784200693419,
+     "bound": 0.020820176301040126,
+     "reason": "d_device 0.0102187 <= 1.5 * 0.0125468 + 0.002"
+    },
+    {
+     "key": "frames_agreement",
+     "verdict": "PASS",
+     "type": "agreement",
+     "d_device": 0.0017574692442882123,
+     "e_ref": 0.002570626655824526,
+     "bound": 0.004855939983736789,
+     "reason": "d_device 0.00175747 <= 1.5 * 0.00257063 + 0.001"
+    },
+    {
+     "key": "words_agreement",
+     "verdict": "PASS",
+     "type": "agreement",
+     "d_device": 0.012479201331114798,
+     "e_ref": 0.01955074875207985,
+     "bound": 0.030326123128119775,
+     "reason": "d_device 0.0124792 <= 1.5 * 0.0195507 + 0.001"
+    }
+   ]
+  },
+  "patient": {
+   "items_pooled": 57,
+   "rows": [
+    {
+     "key": "sub_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 1.6360606285070745e-05,
+     "e_ref": 1.667244845404703e-05,
+     "bound": 3.500867268107054e-05,
+     "reason": "d_device 1.63606e-05 <= 1.5 * 1.66724e-05 + 1e-05"
+    },
+    {
+     "key": "sub_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.005842505624727314,
+     "e_ref": 0.005805001113586734,
+     "bound": 0.010707501670380102,
+     "reason": "d_device 0.00584251 <= 1.5 * 0.005805 + 0.002"
+    },
+    {
+     "key": "h4_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 1.7257988765839727e-06,
+     "e_ref": 1.797557387994697e-05,
+     "bound": 3.6963360819920456e-05,
+     "reason": "d_device 1.7258e-06 <= 1.5 * 1.79756e-05 + 1e-05"
+    },
+    {
+     "key": "h4_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.002088401075443832,
+     "e_ref": 0.00602329238366082,
+     "bound": 0.01103493857549123,
+     "reason": "d_device 0.0020884 <= 1.5 * 0.00602329 + 0.002"
+    },
+    {
+     "key": "h8_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 4.042508874646522e-06,
+     "e_ref": 2.608569766748836e-05,
+     "bound": 4.912854650123254e-05,
+     "reason": "d_device 4.04251e-06 <= 1.5 * 2.60857e-05 + 1e-05"
+    },
+    {
+     "key": "h8_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.003081908183928788,
+     "e_ref": 0.0073513697250774095,
+     "bound": 0.013027054587616113,
+     "reason": "d_device 0.00308191 <= 1.5 * 0.00735137 + 0.002"
+    },
+    {
+     "key": "h12_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 5.0917740114231336e-06,
+     "e_ref": 2.0117451121404173e-05,
+     "bound": 4.017617668210626e-05,
+     "reason": "d_device 5.09177e-06 <= 1.5 * 2.01175e-05 + 1e-05"
+    },
+    {
+     "key": "h12_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.0034533014418970578,
+     "e_ref": 0.006407074140102788,
+     "bound": 0.011610611210154182,
+     "reason": "d_device 0.0034533 <= 1.5 * 0.00640707 + 0.002"
+    },
+    {
+     "key": "enc_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 3.483422089090027e-05,
+     "e_ref": 8.067827549396167e-05,
+     "bound": 0.0001310174132409425,
+     "reason": "d_device 3.48342e-05 <= 1.5 * 8.06783e-05 + 1e-05"
+    },
+    {
+     "key": "enc_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.008403806499555142,
+     "e_ref": 0.012853507619204885,
+     "bound": 0.02128026142880733,
+     "reason": "d_device 0.00840381 <= 1.5 * 0.0128535 + 0.002"
+    },
+    {
+     "key": "logits_pcc",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 3.2634628502781204e-05,
+     "e_ref": 6.271855605377574e-05,
+     "bound": 0.00010407783408066361,
+     "reason": "d_device 3.26346e-05 <= 1.5 * 6.27186e-05 + 1e-05"
+    },
+    {
+     "key": "logits_nrmse",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.00819245109852143,
+     "e_ref": 0.011419914654875848,
+     "bound": 0.01912987198231377,
+     "reason": "d_device 0.00819245 <= 1.5 * 0.0114199 + 0.002"
+    },
+    {
+     "key": "frames_agreement",
+     "verdict": "PASS",
+     "type": "agreement",
+     "d_device": 0.0011698880976602766,
+     "e_ref": 0.00264496439471007,
+     "bound": 0.004967446592065105,
+     "reason": "d_device 0.00116989 <= 1.5 * 0.00264496 + 0.001"
+    },
+    {
+     "key": "words_agreement",
+     "verdict": "PASS",
+     "type": "agreement",
+     "d_device": 0.015801354401805856,
+     "e_ref": 0.028216704288939076,
+     "bound": 0.043325056433408615,
+     "reason": "d_device 0.0158014 <= 1.5 * 0.0282167 + 0.001"
+    }
+   ]
+  }
+ }
+}

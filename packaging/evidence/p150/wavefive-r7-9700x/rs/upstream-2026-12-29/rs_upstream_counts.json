@@ -1,0 +1,168 @@
+{
+ "source": "rs_upstream.json of the upstream-pipeline run of 2026-12-29, without its upstream_notebook_normaliser block; the full file stays in the development record",
+ "source_sha256": "ad9ac937128584708bc06e620c8e19beec8ce22580953d5e09fca09ec6e602bc",
+ "left_out": "A second normaliser, from Google's notebook, was also run; its numbers are left out until a possible counting issue is settled.",
+ "label": "reported, not gated",
+ "commit": "a1197455c2420cd8a6dd70b8080b5df418d5d8c5",
+ "run_commit": "a1197455c2420cd8a6dd70b8080b5df418d5d8c5",
+ "gate_commit": "c0297da3651c7cbca092b5e0430c20c98c290b26",
+ "rs_verdict_sha256": "d38301e0bdfe3dce200a29d3e84eba2cca9215ef2060e147bf5577d559daeb12",
+ "release_revision": "ae1e4845b4b07479735d93e1e591e566435b7104",
+ "pipeline": {
+  "type": "ctc",
+  "model": "LasrForCTC",
+  "dtype": "torch.float32",
+  "tokenizer": "LasrTokenizer",
+  "device": "cpu",
+  "chunk_length_s": 20.0,
+  "stride_length_s": 2.0
+ },
+ "hyp_sha256": {
+  "items": "eb40452095b2bd06105738b3c7a175f67c1365198a34dc5baa3a16c98218a0e9",
+  "recordings": "e3b83c4f5626b3a231d80282a31731b02ca51e463ea4d49857fbec4cf968cf49"
+ },
+ "normaliser": "dev/rs_wer.py: markup dropped, text.words, fillers removed; edits by text.edits",
+ "units": {
+  "upstream_recordings": "full recordings against the full channel transcript",
+  "upstream_items": "the 171 items",
+  "fp32": "the 171 items",
+  "device": "the 171 items"
+ },
+ "reproduces_the_recorded_wer": true,
+ "runs": {
+  "upstream_items": {
+   "all": {
+    "units": 171,
+    "reference_words": 4244,
+    "substitutions": 734,
+    "deletions": 1160,
+    "insertions": 102,
+    "errors": 1996,
+    "wer": 0.470311027332705
+   },
+   "doctor": {
+    "units": 114,
+    "reference_words": 3051,
+    "substitutions": 534,
+    "deletions": 766,
+    "insertions": 63,
+    "errors": 1363,
+    "wer": 0.4467387741724025
+   },
+   "patient": {
+    "units": 57,
+    "reference_words": 1193,
+    "substitutions": 200,
+    "deletions": 394,
+    "insertions": 39,
+    "errors": 633,
+    "wer": 0.5305951383067896
+   }
+  },
+  "upstream_recordings": {
+   "all": {
+    "units": 114,
+    "reference_words": 81331,
+    "substitutions": 12986,
+    "deletions": 26962,
+    "insertions": 1872,
+    "errors": 41820,
+    "wer": 0.514195079367031
+   },
+   "doctor": {
+    "units": 57,
+    "reference_words": 49557,
+    "substitutions": 8111,
+    "deletions": 15631,
+    "insertions": 1029,
+    "errors": 24771,
+    "wer": 0.4998486591198014
+   },
+   "patient": {
+    "units": 57,
+    "reference_words": 31774,
+    "substitutions": 4875,
+    "deletions": 11331,
+    "insertions": 843,
+    "errors": 17049,
+    "wer": 0.5365707811418141
+   }
+  },
+  "fp32": {
+   "all": {
+    "units": 171,
+    "reference_words": 4244,
+    "substitutions": 734,
+    "deletions": 1160,
+    "insertions": 102,
+    "errors": 1996,
+    "wer": 0.470311027332705
+   },
+   "doctor": {
+    "units": 114,
+    "reference_words": 3051,
+    "substitutions": 534,
+    "deletions": 766,
+    "insertions": 63,
+    "errors": 1363,
+    "wer": 0.4467387741724025
+   },
+   "patient": {
+    "units": 57,
+    "reference_words": 1193,
+    "substitutions": 200,
+    "deletions": 394,
+    "insertions": 39,
+    "errors": 633,
+    "wer": 0.5305951383067896
+   }
+  },
+  "device": {
+   "all": {
+    "units": 171,
+    "reference_words": 4244,
+    "substitutions": 732,
+    "deletions": 1168,
+    "insertions": 100,
+    "errors": 2000,
+    "wer": 0.471253534401508
+   },
+   "doctor": {
+    "units": 114,
+    "reference_words": 3051,
+    "substitutions": 534,
+    "deletions": 770,
+    "insertions": 61,
+    "errors": 1365,
+    "wer": 0.4473942969518191
+   },
+   "patient": {
+    "units": 57,
+    "reference_words": 1193,
+    "substitutions": 198,
+    "deletions": 398,
+    "insertions": 39,
+    "errors": 635,
+    "wer": 0.5322715842414082
+   }
+  }
+ },
+ "differs_from_fp32": {
+  "upstream_items": {
+   "raw_text": 0,
+   "words": 0,
+   "word_edits": 0
+  },
+  "device": {
+   "raw_text": 39,
+   "words": 35,
+   "word_edits": 42
+  }
+ },
+ "jiwer_total_errors_equal": {
+  "upstream_items": true,
+  "upstream_recordings": true,
+  "fp32": true,
+  "device": true
+ }
+}

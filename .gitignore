@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# third-party code, papers and weights: pinned in upstream.lock.json, never committed
+/refs/
+*.safetensors
+*.kenlm
+*.arpa*
+*.pt
+*.npz
+*.npy
+*.wav
+*.mp3
+*.flac
+generated/
+eval/cache/

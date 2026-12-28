@@ -1,0 +1,10 @@
+{
+ "state": "complete",
+ "traceback_in_log": false,
+ "host_record_of_complete_attempts": {
+  "device": [],
+  "refs": []
+ },
+ "host_record_not_read": {},
+ "device_attempt": "attempt-1"
+}

@@ -1,0 +1,115 @@
+{
+ "fetched": "2026-12-25",
+ "release": {
+  "repository": "https://huggingface.co/google/medasr",
+  "revision": "ae1e4845b4b07479735d93e1e591e566435b7104",
+  "revision_date": "2026-05-26T16:48:04.000Z",
+  "gated": "auto",
+  "licence": "Health AI Developer Foundations terms of use (https://developers.google.com/health-ai-developer-foundations/terms)",
+  "parameters_f32": 105282816,
+  "downloaded_by_this_repository": "nothing. A check on 2026-12-26 compared the copy already on the test PC (fetched 2026-12-23): sizes, git blob sha1, and the Hub's LFS sha256 of the three large files below",
+  "files": {
+   ".gitattributes": {
+    "bytes": 1605,
+    "git_blob_sha1": "c2f691ec4596c35c66310f6d26514ef04a362121"
+   },
+   "README.md": {
+    "bytes": 15855,
+    "git_blob_sha1": "4e901247d5761cd8e5e95e5af54a8d781a5c3f12"
+   },
+   "added_tokens.json": {
+    "bytes": 2409,
+    "git_blob_sha1": "86274a18d83647b93e1eb775b4b3550a91766234"
+   },
+   "config.json": {
+    "bytes": 1137,
+    "git_blob_sha1": "d6911cb9a3fa6833dd912282095e04d21ec5dfdd"
+   },
+   "lm_6.arpa.xz": {
+    "bytes": 240317220,
+    "sha256_pending": "hidden by the Hub for anonymous requests on a gated repo; not recorded"
+   },
+   "lm_6.kenlm": {
+    "bytes": 704341068,
+    "sha256_pending": "hidden by the Hub for anonymous requests on a gated repo; not recorded"
+   },
+   "model.safetensors": {
+    "bytes": 421172424,
+    "sha256": "03f61725f0c799624a4408e79ba3b0b3f43e9b54e994b1ba23949ae7b5a4a698"
+   },
+   "notebook.ipynb": {
+    "bytes": 118278,
+    "git_blob_sha1": "23c28d1d70152d1693fea545f4d813baea8ab865"
+   },
+   "preprocessor_config.json": {
+    "bytes": 284,
+    "git_blob_sha1": "f0bf3713b4145f21d174e886e248966aba9a6ac6"
+   },
+   "processor_config.json": {
+    "bytes": 371,
+    "git_blob_sha1": "a8295064f6e1e847ad3726a2b71faec0bbfa55c9"
+   },
+   "spiece.model": {
+    "bytes": 246526,
+    "sha256": "ef70658038e59086177bb16bdaf165e1bd9667905959fa1d538925a6489836e4"
+   },
+   "test_audio.wav": {
+    "bytes": 1401678,
+    "sha256": "f762591b44f3672e4b5b464d89912d43e12510082a8471c5fb85ec03dcb9d794"
+   },
+   "tokenizer.json": {
+    "bytes": 51454,
+    "git_blob_sha1": "e52b5511d41c42837a7bbd9ea717a7e973a06b0a"
+   },
+   "tokenizer_config.json": {
+    "bytes": 5120,
+    "git_blob_sha1": "189b1c53c64c059e58ec13c752b8892ec392b723"
+   }
+  }
+ },
+ "transformers": {
+  "version": "5.12.1",
+  "source": "PyPI",
+  "licence": "Apache-2.0",
+  "files": {
+   "models/lasr/modeling_lasr.py": "0f4ed82c11d44b1d31c09e14cb591d5fd1bf860860dac063163ecbe4d069a426",
+   "models/lasr/configuration_lasr.py": "4683bf938b87f6f8945f8bb8d8f64780dc0a63a3e752e10e180f147841741f30",
+   "models/lasr/feature_extraction_lasr.py": "a7c5002883b12363ecb9f5bae15766d3768d3b52634da40d7aef9da541a17d60",
+   "models/lasr/tokenization_lasr.py": "2cd48340f99122e5eedf7a66f60720b4f2bbbbe0e89da9ba4d9e7ddf6b9c0bbf",
+   "models/lasr/processing_lasr.py": "1a07c64600ee9bb21e18233ea39cc4541eb48c8ab6d6f370ec3daef3476207e2",
+   "pipelines/automatic_speech_recognition.py": "3b252f1b25cb97dd16c488e7d5003ae72b1928b68df156df8f3d71c2ec00769c"
+  }
+ },
+ "medasr_repo": {
+  "repository": "https://github.com/Google-Health/medasr",
+  "commit": "ad843cb81b3e610e1868ed38f7230a70b66ed7e8",
+  "commit_date": "2026-01-05T21:07:50Z",
+  "licence": "Apache-2.0",
+  "dir": "refs/medasr",
+  "files": {
+   "README.md": "1224d5c909b240762e59160e9242c31c976ea22943c0d14f93ec218e062f45b1",
+   "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "notebooks/quick_start_with_hugging_face.ipynb": "58148c8baf74d0468316371bee4cb56fba7c947ec61743027906f051bbef4f2e",
+   "python/serving/predictor.py": "8d97df70200a24f52527bc72bb98d8ebafb016dacd04278ca08b6179f186c8b4",
+   "python/serving/model_repository/default/1/model.py": "5dcd56d510b17f7e03dbe04a3c52cad9e112526619c3942f99f7a2a2c55b191f"
+  }
+ },
+ "paper": {
+  "arxiv": "2605.16555v1",
+  "licence": "CC BY 4.0",
+  "bytes": 303890,
+  "sha256": "b9ab2c0104f395180d6d7df68af5748de884b37c7c95fe17b80c150dcf459a95",
+  "dir": "refs/paper"
+ },
+ "tt_metal_reference": {
+  "path": "models/experimental/parakeet",
+  "commit": "18b718f8",
+  "licence": "Apache-2.0",
+  "note": "read only; no code copied"
+ },
+ "tt_med_common": {
+  "version": "0.5.0",
+  "source_commit": "f44a191d6b90f39707bd1ed2cd416dbb2dbc5d9d"
+ },
+ "weights_downloaded": []
+}

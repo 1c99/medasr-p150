@@ -1,0 +1,49 @@
+{
+ "items_without_a_device_transcript": [],
+ "wer": {
+  "all": {
+   "items": 171,
+   "reference_words": 4244,
+   "wer": {
+    "fp32": 0.470311027332705,
+    "bf16": 0.47101790763430723,
+    "device": 0.471253534401508
+   }
+  },
+  "doctor": {
+   "items": 114,
+   "reference_words": 3051,
+   "wer": {
+    "fp32": 0.4467387741724025,
+    "bf16": 0.4470665355621108,
+    "device": 0.4473942969518191
+   }
+  },
+  "patient": {
+   "items": 57,
+   "reference_words": 1193,
+   "wer": {
+    "fp32": 0.5305951383067896,
+    "bf16": 0.5322715842414082,
+    "device": 0.5322715842414082
+   }
+  }
+ },
+ "difference": {
+  "device_minus_fp32": 0.000942507068803016,
+  "interval_95": [
+   -0.000756458304680695,
+   0.0025647153491402857
+  ],
+  "consultations": 57,
+  "resamples": 10000,
+  "seed": 20261228,
+  "cluster": "consultation",
+  "numpy": "1.26.4"
+ },
+ "items_differing_from_fp32": {
+  "bf16": 55,
+  "device": 39
+ }
+}
+RC=0

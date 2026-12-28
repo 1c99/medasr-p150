@@ -1,0 +1,9 @@
+canon8_r1  02:21:56 up 4 days,  6:25,  4 users,  load average: 4.62, 7.41, 8.77
+dev_r1  02:24:24 up 4 days,  6:28,  5 users,  load average: 2.56, 5.35, 7.78
+native8_r1  02:25:17 up 4 days,  6:29,  5 users,  load average: 3.70, 5.16, 7.58
+canon8_r2  02:36:28 up 4 days,  6:40,  5 users,  load average: 4.68, 4.05, 5.68
+dev_r2  02:39:16 up 4 days,  6:43,  4 users,  load average: 2.55, 3.33, 5.13
+native8_r2  02:40:50 up 4 days,  6:44,  5 users,  load average: 3.89, 3.42, 4.97
+canon8_r3  02:46:17 up 4 days,  6:50,  7 users,  load average: 13.85, 7.42, 5.96
+dev_r3  02:51:45 up 4 days,  6:55,  6 users,  load average: 2.53, 4.40, 5.06
+native8_r3  02:52:18 up 4 days,  6:56,  7 users,  load average: 3.55, 4.43, 5.05

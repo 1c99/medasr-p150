@@ -1,0 +1,1 @@
+cd ~/medasr-rs/run-c0297da/src && bash dev/rs_device.sh ~/data/medasr-p150/weights ~/data/medasr-p150/primock57 ~/data/medasr-p150/rs-2026-12-28 5a1113b3f0500b892e60474849b443aee41dafea c0297da3651c7cbca092b5e0430c20c98c290b26 > ~/medasr-rs/run-c0297da/device.out 2>&1; echo "OUTER_RC=$?" >> ~/medasr-rs/run-c0297da/device.out
